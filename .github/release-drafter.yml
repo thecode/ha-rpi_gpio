@@ -1,12 +1,12 @@
-change-template: "- #$NUMBER - $TITLE (@$AUTHOR)"
+pr-template: "- #$PR_NUMBER - $PR_TITLE (@$PR_AUTHOR)"
 categories:
   - title: "⚠ Breaking Changes"
-    labels:
-      - "breaking-change"
+    when:
+      label: "breaking-change"
   - title: "⬆️ Dependencies"
     collapse-after: 1
-    labels:
-      - "dependencies"
+    when:
+      label: "dependencies"
 template: |
   ## What’s Changed
 
